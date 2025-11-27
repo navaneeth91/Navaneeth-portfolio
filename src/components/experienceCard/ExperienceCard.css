@@ -1,0 +1,210 @@
+/* ------------------------------
+   MAIN WRAPPER
+------------------------------ */
+.experience-main {
+  width: 100%;
+}
+
+.basic-experience {
+  margin-left: 6%;
+  margin-right: 6%;
+}
+
+
+/* ------------------------------
+   HEADING AREA
+------------------------------ */
+.experience-heading-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.experience-heading-img-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.experience-heading-img-div > * {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+}
+
+.experience-heading-text-div {
+  text-align: center;
+  flex: 1;
+}
+
+.experience-heading-text {
+  font-size: 56px;
+  font-weight: 400;
+  font-family: "Google Sans Medium";
+  line-height: 1.1;
+  margin-top: 60px;
+}
+
+.experience-heading-sub-text {
+  font-size: 28px;
+  font-family: "Google Sans Regular";
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.experience-header-detail-text {
+  font-size: 18px;
+  line-height: 28px;
+  margin: 0 40px;
+  font-family: "Google Sans Regular";
+}
+
+
+/* ------------------------------
+   BREAKPOINTS
+------------------------------ */
+@media (max-width: 1380px) {
+  .experience-heading-text {
+    font-size: 48px;
+  }
+  .experience-heading-sub-text {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .experience-heading-div {
+    flex-direction: column;
+  }
+
+  .experience-header-detail-text {
+    margin: 10px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .experience-heading-text {
+    font-size: 32px;
+    margin-top: 20px;
+  }
+
+  .experience-heading-sub-text {
+    font-size: 18px;
+  }
+
+  .experience-header-detail-text {
+    font-size: 15px;
+    margin: 0 10px;
+    line-height: normal;
+  }
+}
+
+
+/* ------------------------------
+   EXPERIENCE CARDS
+------------------------------ */
+.experience-card {
+  width: 100%;
+  min-width: 340px;
+  background: white;
+  margin: 20px auto;
+  padding: 15px 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 4px 3px 20px -2px rgba(0,0,0,0.25);
+}
+
+.experience-card-header-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.experience-card-logo-div {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+.experience-card-logo {
+  width: 130px;
+  height: 130px;
+  box-shadow: 4px 3px 20px -2px grey;
+  border-radius: 65px; /* Keep circle */
+}
+
+
+.experience-card-title {
+  font-size: 22px;
+  font-family: "Google Sans Medium";
+}
+
+.experience-card-company {
+  font-size: 16px;
+  font-family: "Google Sans Regular";
+}
+
+.experience-card-company a {
+  color: inherit;
+  text-decoration: none;
+  position: relative;
+}
+
+.experience-card-company a:hover::before {
+  visibility: visible;
+  transform: scaleX(1);
+}
+
+.experience-card-company a::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 1px;
+  bottom: -3px;
+  left: 0;
+  background-color: currentColor;
+  visibility: hidden;
+  transform: scaleX(0);
+  transition: 0.3s ease-in-out;
+}
+
+.experience-card-duration {
+  font-size: 14px;
+  color: #868e96;
+  text-align: right;
+}
+
+.experience-card-location {
+  font-size: 14px;
+  color: #868e96;
+}
+
+.experience-card-description {
+  margin-top: 10px;
+  font-size: 16px;
+  text-align: justify;
+  font-family: "Google Sans Regular";
+}
+
+
+/* ------------------------------
+   MOBILE CARD FIXES
+------------------------------ */
+@media (max-width: 768px) {
+  .experience-card {
+    text-align: center;
+    padding: 20px;
+  }
+
+  .experience-card-header-div {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .experience-card-description {
+    margin: 10px 5px;
+  }
+}
